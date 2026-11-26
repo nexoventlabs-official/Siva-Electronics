@@ -1,7 +1,7 @@
 {
-  "name": "siva-electronics-backend",
+  "name": "extramart-hyper-market-backend",
   "version": "1.0.0",
-  "description": "Backend API for Siva Electronics with Paytm payment integration",
+  "description": "Backend API for Extramart Hyper Market with Paytm payment integration",
   "type": "module",
   "main": "src/server.js",
   "scripts": {

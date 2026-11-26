@@ -171,7 +171,7 @@ export async function generateQRCode(req, res) {
 
     // Using Paytm UPI ID format
     const upiId = 'sivaelectronics@paytm';
-    const merchantName = 'SIVA ELECTRONICS';
+    const merchantName = 'EXTRAMART HYPER MARKET';
     const transactionRef = orderId;
     const upiDescription = description || 'Payment for order';
 

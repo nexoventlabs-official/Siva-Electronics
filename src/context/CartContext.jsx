@@ -65,7 +65,7 @@ export const CartProvider = ({ children }) => {
 
   // Load cart from localStorage on mount
   useEffect(() => {
-    const savedCart = localStorage.getItem('sivaElectronicsCart');
+    const savedCart = localStorage.getItem('extramartCart');
     if (savedCart) {
       dispatch({ type: 'LOAD_CART', payload: JSON.parse(savedCart) });
     }
@@ -73,7 +73,7 @@ export const CartProvider = ({ children }) => {
 
   // Save cart to localStorage whenever it changes
   useEffect(() => {
-    localStorage.setItem('sivaElectronicsCart', JSON.stringify(state.items));
+    localStorage.setItem('extramartCart', JSON.stringify(state.items));
   }, [state.items]);
 
   const addToCart = (product, quantity = 1) => {

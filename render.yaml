@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: siva-electronics-backend
+    name: extramart-hyper-market-backend
     runtime: node
     region: oregon
     plan: free
@@ -31,7 +31,7 @@ services:
         sync: false
 
   - type: static
-    name: siva-electronics-frontend
+    name: extramart-hyper-market-frontend
     runtime: static
     region: oregon
     plan: free

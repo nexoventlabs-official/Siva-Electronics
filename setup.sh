@@ -1,9 +1,9 @@
 #!/bin/bash
 
-# Siva Electronics - Quick Start Script
+# Extramart Hyper Market - Quick Start Script
 # Run this to set up development environment
 
-echo "🚀 Siva Electronics - QR Payment Setup"
+echo "🚀 Extramart Hyper Market - QR Payment Setup"
 echo "========================================"
 echo ""
 

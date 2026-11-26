@@ -13,14 +13,14 @@ const CancellationRefund = () => {
         <div className="policy-header">
           <h1>Cancellation & Refund Policy</h1>
           <p className="policy-subtitle">Flexible cancellation and hassle-free refunds</p>
-          <p className="website-info">Visit us at <a href="http://sivaappliances.shop/" target="_blank" rel="noopener noreferrer" className="website-link">sivaappliances.shop</a></p>
+          <p className="website-info">Visit us at <a href="https://extramart.online/" target="_blank" rel="noopener noreferrer" className="website-link">extramart.online</a></p>
         </div>
         <p className="last-updated">Last Updated: August 2025</p>
 
         <div className="policy-content">
           <section className="policy-section">
             <p>
-              At <strong>Siva Electronics & Home Appliances</strong>, customer satisfaction is our priority. 
+              At <strong>Extramart Hyper Market</strong>, customer satisfaction is our priority. 
               While we strive to deliver high-quality appliances and services, we understand that cancellations 
               or refunds may occasionally be required. This policy outlines how we handle such requests in a 
               clear and transparent manner.
@@ -50,7 +50,7 @@ const CancellationRefund = () => {
             <ul>
               <li>Return requests must be raised within 48 hours of delivery.</li>
               <li>The product must be unused, with all original packaging, manuals, and accessories intact.</li>
-              <li>Installation-based appliances (e.g., ACs, washing machines) must not be uninstalled without authorization from Siva Electronics & Home Appliances or the manufacturer.</li>
+              <li>Installation-based appliances (e.g., ACs, washing machines) must not be uninstalled without authorization from Extramart Hyper Market or the manufacturer.</li>
             </ul>
           </section>
 
@@ -79,7 +79,7 @@ const CancellationRefund = () => {
             <h2>Warranty & Service Claims</h2>
             <ul>
               <li>Most appliances come with a manufacturer's warranty. Warranty claims must be processed directly with the authorized service center.</li>
-              <li>For installation or service issues handled by Siva Electronics & Home Appliances, customers can reach out to our support team for assistance.</li>
+              <li>For installation or service issues handled by Extramart Hyper Market, customers can reach out to our support team for assistance.</li>
               <li>Refunds are not applicable for issues covered under warranty but will be handled through repair/replacement as per manufacturer policy.</li>
             </ul>
           </section>
@@ -98,12 +98,15 @@ const CancellationRefund = () => {
             <h2>Need Help?</h2>
             <p>For cancellation, return, or refund assistance, please contact:</p>
             <div className="contact-details">
-              <p><strong>Siva Electronics & Home Appliances</strong></p>
+              <p><strong>Extramart Hyper Market</strong></p>
               <p>📍 OPP. TO 21, J.K.PLAZA, PALLIPAT MAIN ROAD, PODHATUR PETTAI, Tiruvallur, Tamil Nadu, 631208</p>
               <p>📞 +91 99436 91712 / +91 63837 91917</p>
-              <p>📧 Email: sivaelectronicsandhomeapplianc@gmail.com</p>
-              <p>📧 Customer Support: contact@sivaappliances.shop</p>
-              <p>🌐 Website: <a href="http://sivaappliances.shop/" target="_blank" rel="noopener noreferrer">http://sivaappliances.shop/</a></p>
+              <p>📧 Email: contact@extramart.online</p>
+              <p>📧 Customer Support: contact@extramart.online</p>
+              <p>🌐 Website: <a href="https://extramart.online/" target="_blank" rel="noopener noreferrer">https://extramart.online/</a></p>
+              <p>🏢 Legal Name: RAANTHAM CHANDIRA BABU KARTHIK</p>
+              <p>🏪 Trade Name: Extramart Hyper Market</p>
+              <p>🔢 GST No: 33BKPPK9686N1Z2</p>
               <p><strong>Our team is available Mon–Sat, 10 AM – 7 PM IST.</strong></p>
             </div>
           </section>

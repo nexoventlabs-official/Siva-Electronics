@@ -92,7 +92,7 @@ const Contact = () => {
                 </div>
                 <div className="method-details">
                   <h3>Email Us</h3>
-                  <p>sivaelectronicsandhomeapplianc@gmail.com</p>
+                  <p>contact@extramart.online</p>
                 </div>
               </div>
 
@@ -198,7 +198,7 @@ const Contact = () => {
           <div className="map-placeholder">
             <div className="map-content">
               <MapPin size={48} />
-              <h3>Siva Electronics & Home Appliances</h3>
+              <h3>Extramart Hyper Market</h3>
               <p>OPP. TO 21, J.K.PLAZA, PALLIPAT MAIN ROAD, PODHATUR PETTAI, Tiruvallur, Tamil Nadu, 631208</p>
               <p>Interactive map would be integrated here</p>
             </div>

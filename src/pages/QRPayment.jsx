@@ -42,7 +42,7 @@ const QRPayment = ({ orderId, amount, description, onBack, onPaymentComplete }) 
         body: JSON.stringify({
           orderId: String(orderId).trim(),
           amount: String(amount).trim(),
-          description: description || 'Siva Electronics Payment'
+          description: description || 'Extramart Hyper Market Payment'
         }),
         signal: controller.signal
       });
@@ -116,7 +116,7 @@ const QRPayment = ({ orderId, amount, description, onBack, onPaymentComplete }) 
           <div className="merchant-info">
             <div className="merchant-icon">🏪</div>
             <div className="merchant-details">
-              <h3>SIVA ELECTRONICS</h3>
+              <h3>EXTRAMART HYPER MARKET</h3>
               <p>Electronics & Gadgets</p>
             </div>
           </div>

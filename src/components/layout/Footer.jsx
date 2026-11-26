@@ -12,8 +12,8 @@ const Footer = () => {
           <div className="footer-section">
             <div className="footer-logo">
               <div className="logo-text">
-                <span className="logo-main">Siva Electronics</span>
-                <span className="logo-sub">& Home Appliances</span>
+                <span className="logo-main">Extramart</span>
+                <span className="logo-sub">Hyper Market</span>
               </div>
             </div>
             <p className="footer-description">
@@ -65,7 +65,7 @@ const Footer = () => {
               </div>
               <div className="contact-item">
                 <Mail size={16} />
-                <span>sivaelectronicsandhomeapplianc@gmail.com</span>
+                <span>contact@extramart.online</span>
               </div>
             </div>
           </div>
@@ -93,7 +93,7 @@ const Footer = () => {
         <div className="footer-bottom">
           <div className="footer-bottom-content">
             <p className="copyright">
-              © 2025 Siva Electronics & Home Appliances. All rights reserved.
+              © 2025 Extramart Hyper Market. All rights reserved.
             </p>
             <div className="footer-bottom-links">
               <Link to="/privacy-policy">Privacy Policy</Link>

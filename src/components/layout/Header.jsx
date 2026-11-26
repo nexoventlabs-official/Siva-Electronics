@@ -40,8 +40,8 @@ const Header = () => {
           {/* Logo */}
           <Link to="/" className="logo" onClick={handleNavClick}>
             <div className="logo-text">
-              <span className="logo-main">Siva Electronics</span>
-              <span className="logo-sub">& Home Appliances</span>
+              <span className="logo-main">Extramart</span>
+              <span className="logo-sub">Hyper Market</span>
             </div>
           </Link>
 

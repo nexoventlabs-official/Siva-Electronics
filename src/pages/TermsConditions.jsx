@@ -13,16 +13,16 @@ const TermsConditions = () => {
         <div className="policy-header">
           <h1>Terms & Conditions</h1>
           <p className="policy-subtitle">Please read these terms carefully</p>
-          <p className="website-info">Visit us at <a href="http://sivaappliances.shop/" target="_blank" rel="noopener noreferrer" className="website-link">sivaappliances.shop</a></p>
+          <p className="website-info">Visit us at <a href="https://extramart.online/" target="_blank" rel="noopener noreferrer" className="website-link">extramart.online</a></p>
           <p className="last-updated">Last Updated: August 2025</p>
         </div>
 
         <div className="policy-content">
           <section className="policy-section">
             <p>
-              Welcome to <strong>Siva Electronics & Home Appliances</strong>. By accessing our website, purchasing our products, 
+              Welcome to <strong>Extramart Hyper Market</strong>. By accessing our website, purchasing our products, 
               or booking our services, you agree to the following Terms & Conditions. These terms govern all sales, services, 
-              warranties, and interactions with Siva Electronics & Home Appliances.
+              warranties, and interactions with Extramart Hyper Market.
             </p>
             <p>
               If you do not agree with these terms, we recommend you discontinue use of our services.
@@ -64,14 +64,14 @@ const TermsConditions = () => {
               <li>We ship products across India using trusted courier/logistics providers.</li>
               <li>Estimated delivery times are provided at checkout but may vary depending on location and product availability.</li>
               <li>Tracking details will be shared once an order is dispatched.</li>
-              <li>Siva Electronics & Home Appliances is not liable for delivery delays caused by third-party logistics, weather, or unforeseen events.</li>
+              <li>Extramart Hyper Market is not liable for delivery delays caused by third-party logistics, weather, or unforeseen events.</li>
             </ul>
           </section>
 
           <section className="policy-section">
             <h2>5. Installation, Warranty & Service</h2>
             <ul>
-              <li>Select products include installation services, which may be provided by Siva Electronics & Home Appliances or the manufacturer's authorized team.</li>
+              <li>Select products include installation services, which may be provided by Extramart Hyper Market or the manufacturer's authorized team.</li>
               <li>Warranty terms vary by product and manufacturer and will be communicated at the time of purchase.</li>
               <li>Warranty does not cover damage due to misuse, improper installation (if done by non-authorized personnel), or unauthorized repairs.</li>
             </ul>
@@ -91,7 +91,7 @@ const TermsConditions = () => {
 
           <section className="policy-section">
             <h2>7. User Responsibilities</h2>
-            <p>By engaging with Siva Electronics & Home Appliances, you agree not to:</p>
+            <p>By engaging with Extramart Hyper Market, you agree not to:</p>
             <ul>
               <li>Provide false or misleading order/service information</li>
               <li>Tamper with products or misuse warranty claims</li>
@@ -104,13 +104,13 @@ const TermsConditions = () => {
             <h2>8. Intellectual Property</h2>
             <p>
               All content on our website—including product images, descriptions, logos, and branding—is the intellectual property 
-              of Siva Electronics & Home Appliances. Unauthorized reproduction or commercial use is prohibited.
+              of Extramart Hyper Market. Unauthorized reproduction or commercial use is prohibited.
             </p>
           </section>
 
           <section className="policy-section">
             <h2>9. Limitation of Liability</h2>
-            <p>Siva Electronics & Home Appliances is not liable for:</p>
+            <p>Extramart Hyper Market is not liable for:</p>
             <ul>
               <li>Indirect or incidental damages arising from product use</li>
               <li>Delays in delivery or installation caused by third parties</li>
@@ -131,12 +131,15 @@ const TermsConditions = () => {
             <h2>11. Contact Us</h2>
             <p>For queries, assistance, or clarifications, please contact:</p>
             <div className="contact-details">
-              <p><strong>Siva Electronics & Home Appliances</strong></p>
+              <p><strong>Extramart Hyper Market</strong></p>
               <p>📍 OPP. TO 21, J.K.PLAZA, PALLIPAT MAIN ROAD, PODHATUR PETTAI, Tiruvallur, Tamil Nadu, 631208</p>
               <p>📞 +91 99436 91712 / +91 63837 91917</p>
-              <p>📧 Email: sivaelectronicsandhomeapplianc@gmail.com</p>
-              <p>📧 Customer Support: contact@sivaappliances.shop</p>
-              <p>🌐 Website: <a href="http://sivaappliances.shop/" target="_blank" rel="noopener noreferrer">http://sivaappliances.shop/</a></p>
+              <p>📧 Email: contact@extramart.online</p>
+              <p>📧 Customer Support: contact@extramart.online</p>
+              <p>🌐 Website: <a href="https://extramart.online/" target="_blank" rel="noopener noreferrer">https://extramart.online/</a></p>
+              <p>🏢 Legal Name: RAANTHAM CHANDIRA BABU KARTHIK</p>
+              <p>🏪 Trade Name: Extramart Hyper Market</p>
+              <p>🔢 GST No: 33BKPPK9686N1Z2</p>
             </div>
           </section>
         </div>

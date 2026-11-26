@@ -18,7 +18,7 @@ const Terms = () => {
 
           <section className="terms-section">
             <h2>Use License</h2>
-            <p>Permission is granted to temporarily download one copy of the materials on Siva Electronics & Home Appliances' website for personal, non-commercial transitory viewing only.</p>
+            <p>Permission is granted to temporarily download one copy of the materials on Extramart Hyper Market's website for personal, non-commercial transitory viewing only.</p>
             <p>This is the grant of a license, not a transfer of title, and under this license you may not:</p>
             <ul>
               <li>Modify or copy the materials</li>
@@ -60,7 +60,7 @@ const Terms = () => {
 
           <section className="terms-section">
             <h2>Limitation of Liability</h2>
-            <p>In no event shall Siva Electronics & Home Appliances or its suppliers be liable for any damages arising out of the use or inability to use the materials on the website.</p>
+            <p>In no event shall Extramart Hyper Market or its suppliers be liable for any damages arising out of the use or inability to use the materials on the website.</p>
           </section>
 
           <section className="terms-section">
@@ -71,7 +71,7 @@ const Terms = () => {
           <section className="terms-section">
             <h2>Contact Information</h2>
             <p>If you have any questions about these Terms & Conditions, please contact us at:</p>
-            <p>Email: sivaelectronicsandhomeapplianc@gmail.com<br />Phone: +91 99436 91712</p>
+            <p>Email: contact@extramart.online<br />Phone: +91 99436 91712</p>
           </section>
         </div>
       </div>

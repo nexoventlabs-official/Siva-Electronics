@@ -26,10 +26,10 @@ const About = () => {
 
         {/* About Hero */}
         <div className="about-hero">
-          <h1>About Siva Electronics & Home Appliances</h1>
+          <h1>About Extramart Hyper Market</h1>
           <p>Your trusted partner for premium electronics and home appliances since 2017</p>
           <div className="website-info">
-            <p>Visit us online at <a href="http://sivaappliances.shop/" target="_blank" rel="noopener noreferrer" className="website-link">sivaappliances.shop</a></p>
+            <p>Visit us online at <a href="https://extramart.online/" target="_blank" rel="noopener noreferrer" className="website-link">extramart.online</a></p>
           </div>
         </div>
 
@@ -38,7 +38,7 @@ const About = () => {
           <div className="story-content">
             <h2>Our Story</h2>
             <p>
-              Founded in 2017, Siva Electronics & Home Appliances has been serving customers with
+              Founded in 2017, Extramart Hyper Market has been serving customers with
               high-quality electronics and home appliances for several years. What started as a small
               family business has grown into one of the most trusted electronics retailers in the region.
             </p>
@@ -64,7 +64,7 @@ const About = () => {
 
         {/* Why Choose Us */}
         <div className="why-choose-us">
-          <h2>Why Choose Siva Electronics?</h2>
+          <h2>Why Choose Extramart Hyper Market?</h2>
           <div className="features-grid">
             <div className="feature-item">
               <h3>🏆 Authorized Dealer</h3>
@@ -204,9 +204,9 @@ const About = () => {
           <h2>Our Promise to You</h2>
           <div className="promise-content">
             <p>
-              At Siva Electronics & Home Appliances, we don't just sell products – we build lasting
+              At Extramart Hyper Market, we don't just sell products – we build lasting
               relationships with our customers. Our commitment goes beyond the point of sale.
-              Browse our complete collection online at <a href="http://sivaappliances.shop/" target="_blank" rel="noopener noreferrer" className="website-link">sivaappliances.shop</a>:
+              Browse our complete collection online at <a href="https://extramart.online/" target="_blank" rel="noopener noreferrer" className="website-link">extramart.online</a>:
             </p>
             <ul className="promise-list">
               <li>✅ <strong>Genuine Products:</strong> 100% authentic products with manufacturer warranties</li>

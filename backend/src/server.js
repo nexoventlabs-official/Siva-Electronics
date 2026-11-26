@@ -25,8 +25,8 @@ const allowedOrigins = [
   'http://127.0.0.1:3000',
   'http://127.0.0.1:8080',
   'https://siva-electronics.vercel.app',
-  'https://www.sivaappliances.shop',
-  'https://sivaappliances.shop',
+  'https://www.extramart.online',
+  'https://extramart.online',
   process.env.FRONTEND_URL,
 ].filter(Boolean);
 
@@ -62,7 +62,7 @@ app.use(bodyParser.urlencoded({ limit: '50mb', extended: true }));
 // Root endpoint
 app.get('/', (req, res) => {
   res.json({
-    status: 'Siva Electronics Backend API is running',
+    status: 'Extramart Hyper Market Backend API is running',
     version: '1.0.0',
     environment: process.env.NODE_ENV || 'development',
     endpoints: [

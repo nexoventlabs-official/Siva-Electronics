@@ -14,14 +14,14 @@ const PrivacyPolicy = () => {
         <div className="policy-header">
           <h1>Privacy Policy</h1>
           <p className="policy-subtitle">Your privacy is important to us</p>
-          <p className="website-info">Visit us at <a href="http://sivaappliances.shop/" target="_blank" rel="noopener noreferrer" className="website-link">sivaappliances.shop</a></p>
+          <p className="website-info">Visit us at <a href="https://extramart.online/" target="_blank" rel="noopener noreferrer" className="website-link">extramart.online</a></p>
         </div>
         <p className="last-updated">Last Updated: August 2025</p>
 
         <div className="policy-content">
           <section className="policy-section">
             <p>
-              At <strong>Siva Electronics & Home Appliances</strong>, we respect your trust and are committed to protecting your personal information. 
+              At <strong>Extramart Hyper Market</strong>, we respect your trust and are committed to protecting your personal information. 
               As a retailer and service provider of home appliances and electronics, we ensure that all customer data is collected, 
               stored, and used responsibly—aligned with the Indian IT Act and international data protection principles such as GDPR.
             </p>
@@ -107,14 +107,17 @@ const PrivacyPolicy = () => {
             <h2>Contact Us</h2>
             <p>For questions, concerns, or privacy requests, please contact:</p>
             <div className="contact-details">
-              <p><strong>Siva Electronics & Home Appliances</strong></p>
+              <p><strong>Extramart Hyper Market</strong></p>
               <p>📍 OPP. TO 21, J.K.PLAZA, PALLIPAT MAIN ROAD, PODHATUR PETTAI, Tiruvallur, Tamil Nadu, 631208</p>
               <p>📞 +91 99436 91712 / +91 63837 91917</p>
-              <p>📧 Email: sivaelectronicsandhomeapplianc@gmail.com</p>
-              <p>📧 Customer Support: contact@sivaappliances.shop</p>
-              <p>🌐 Website: <a href="http://sivaappliances.shop/" target="_blank" rel="noopener noreferrer">http://sivaappliances.shop/</a></p>
+              <p>📧 Email: contact@extramart.online</p>
+              <p>📧 Customer Support: contact@extramart.online</p>
+              <p>🌐 Website: <a href="https://extramart.online/" target="_blank" rel="noopener noreferrer">https://extramart.online/</a></p>
+              <p>🏢 Legal Name: RAANTHAM CHANDIRA BABU KARTHIK</p>
+              <p>🏪 Trade Name: Extramart Hyper Market</p>
+              <p>🔢 GST No: 33BKPPK9686N1Z2</p>
             </div>
-            <p className="copyright-notice">© 2025 Siva Electronics & Home Appliances. All Rights Reserved.</p>
+            <p className="copyright-notice">© 2025 Extramart Hyper Market. All Rights Reserved.</p>
           </section>
         </div>
       </div>
