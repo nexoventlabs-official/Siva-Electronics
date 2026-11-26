@@ -13,13 +13,19 @@ BLUE='\033[0;34m'
 YELLOW='\033[1;33m'
 NC='\033[0m' # No Color
 
-# Check Node.js
-echo -e "${BLUE}Checking Node.js installation...${NC}"
-if ! command -v node &> /dev/null; then
-    echo "❌ Node.js not found. Please install from https://nodejs.org"
+# Check Bun installation
+echo -e "${BLUE}Checking Bun installation...${NC}"
+if ! command -v bun &> /dev/null; then
+    echo "❌ Bun not found."
+    echo ""
+    echo "Install Bun with one of these commands:"
+    echo "  macOS/Linux: curl -fsSL https://bun.sh/install | bash"
+    echo "  Windows (PowerShell): irm bun.sh/install.ps1 | iex"
+    echo ""
+    echo "Or visit: https://bun.sh"
     exit 1
 fi
-echo -e "${GREEN}✓ Node.js $(node -v)${NC}"
+echo -e "${GREEN}✓ Bun $(bun --version)${NC}"
 
 # Frontend setup
 echo ""
@@ -32,8 +38,8 @@ if [ ! -f ".env" ]; then
 fi
 
 if [ ! -d "node_modules" ]; then
-    echo "Installing frontend dependencies..."
-    npm install
+    echo "Installing frontend dependencies with Bun..."
+    bun install
 fi
 echo -e "${GREEN}✓ Frontend ready${NC}"
 
@@ -55,8 +61,8 @@ if [ ! -f ".env" ]; then
 fi
 
 if [ ! -d "node_modules" ]; then
-    echo "Installing backend dependencies..."
-    npm install
+    echo "Installing backend dependencies with Bun..."
+    bun install
 fi
 echo -e "${GREEN}✓ Backend ready${NC}"
 
@@ -75,10 +81,10 @@ echo -e "   ${YELLOW}nano backend/.env${NC}"
 echo "   (If not already updated with your credentials)"
 echo ""
 echo "2. Start the backend (in one terminal):"
-echo -e "   ${YELLOW}cd backend && npm run dev${NC}"
+echo -e "   ${YELLOW}cd backend && bun run dev${NC}"
 echo ""
 echo "3. Start the frontend (in another terminal):"
-echo -e "   ${YELLOW}npm run dev${NC}"
+echo -e "   ${YELLOW}bun run dev${NC}"
 echo ""
 echo "4. Frontend will open at: ${BLUE}http://localhost:5173${NC}"
 echo "   Backend API at: ${BLUE}http://localhost:5000${NC}"

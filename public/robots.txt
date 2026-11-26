@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+# Disallow admin or sensitive paths (add more as needed)
+Disallow: /checkout
+Disallow: /cart
+Disallow: /order-confirmation
+
+# Sitemap location
+Sitemap: https://extramart.online/sitemap.xml
